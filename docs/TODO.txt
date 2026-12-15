@@ -1,0 +1,6 @@
+2026, December 15th
+
+
+- TEST CASES :
+  1. FACT CHECKING - YES/NO, primary sources... needs to drill down to the most close source of the "fact"
+  2. RESEARCH TOPICS - detailed questions and answers  
